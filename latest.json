@@ -1,7 +1,7 @@
 {
-  "versionName": "2.0.9.4",
-  "versionCode": 251,
-  "sha256": "8df84029f4cd691a453dcc057329673fab2392a7ce82ce540d7d27055777d78d",
+  "versionName": "2.0.9.5",
+  "versionCode": 252,
+  "sha256": "a02db22c6a7b9224a5c14a54671a2fc4f270760e56e52a6c02a3a800bb3ccb44",
   "changelog": [
     "More reliable notifications with improved device registration and retry handling.",
     "Improved referral information handling in OPD Booking and OPD Update.",
