@@ -1,7 +1,7 @@
 {
-  "versionName": "2.0.9.8.2",
-  "versionCode": 256,
-  "sha256": "ec766e534e424b4021a8a1e163de2c3cb3211eb2bc41df0335568410348e833b",
+  "versionName": "2.0.9.8.3",
+  "versionCode": 257,
+  "sha256": "f33676ddde0e6e9e4c424455c43e8877e718fb760cb2a30ba282e6a6d7c38680",
   "changelog": [
     "Added typed confirmation to prevent accidental OPD deletion.",
     "Improved OPD booking Patient Type and conditional referral handling.",
