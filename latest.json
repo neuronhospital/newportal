@@ -1,13 +1,10 @@
 {
-  "versionName": "2.0.9.7",
-  "versionCode": 254,
-  "sha256": "3d5047022c652e2bbf90433ae998a1a4e8805b4a36b766413c18ffe6a6126ddc",
+  "versionName": "2.0.9.8.2",
+  "versionCode": 256,
+  "sha256": "ec766e534e424b4021a8a1e163de2c3cb3211eb2bc41df0335568410348e833b",
   "changelog": [
-    "More reliable notifications with improved device registration and retry handling.",
-    "Improved referral information handling in OPD Booking and OPD Update.",
-    "More reliable follow-up synchronization that adapts to the doctor’s schedule and active city.",
-    "Improved app update installation and verification.",
-    "Refined location prompts, notification-card layout, and follow-up age display.",
-    "Ambajogai EEG Calls now support mandatory mobile numbers for booking and updates, with numbers shown in statistics and patient details."
+    "Added typed confirmation to prevent accidental OPD deletion.",
+    "Improved OPD booking Patient Type and conditional referral handling.",
+    "Refined cancelled OPD cards with compact layout and faint red background."
   ]
 }
