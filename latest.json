@@ -1,10 +1,13 @@
 {
-  "versionName": "2.0.9.8.6",
-  "versionCode": 260,
-  "sha256": "fb8b3c7c82f34d995edf17d3bc4891ffad13a29c2e5876d263e3872209f68605",
+  "versionName": "2.0.10",
+  "versionCode": 265,
+  "sha256": "2619bfc45202f687a39ca2f50475e91d74c4060bed69f0f4ea236e3619604b62",
   "changelog": [
-    "Added typed confirmation to prevent accidental OPD deletion.",
-    "Improved OPD booking Patient Type and conditional referral handling.",
-    "Refined cancelled OPD cards with compact layout and faint red background."
+    "Added WhatsApp number validation to reject 10-digit numbers containing the same repeated digit.",
+    "Disabled copy, cut, and paste actions in WhatsApp number fields across OPD Booking, OPD Update, PreBooking, and EEG Calls booking/update screens.",
+    "Removed the two-year date restriction from follow-up patient name searches.",
+    "Added a status message when a patient is not found in local follow-up data and spreadsheet search begins.",
+    "Updated All Cities patient-detail ordering for daily statistics to follow scheduled city session times, placing morning-session cities before evening-session cities.",
+    "Applied schedule-based ordering to both local and spreadsheet statistics results while preserving patient order within each city."
   ]
 }
