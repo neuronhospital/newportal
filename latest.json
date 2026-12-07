@@ -1,7 +1,7 @@
 {
-  "versionName": "2.0.10",
-  "versionCode": 265,
-  "sha256": "2619bfc45202f687a39ca2f50475e91d74c4060bed69f0f4ea236e3619604b62",
+  "versionName": "2.0.11",
+  "versionCode": 268,
+  "sha256": "6246157f8e5dc0c999c94633b4a6952fc235fed7c7c0436897bf1c533ecd7aa5",
   "changelog": [
     "Added WhatsApp number validation to reject 10-digit numbers containing the same repeated digit.",
     "Disabled copy, cut, and paste actions in WhatsApp number fields across OPD Booking, OPD Update, PreBooking, and EEG Calls booking/update screens.",
