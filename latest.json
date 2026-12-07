@@ -1,7 +1,7 @@
 {
-  "versionName": "2.0.13",
-  "versionCode": 270,
-  "sha256": "7b3a46d27d491fe2ac81826387c1f19fa4a38f2cdaa517268637ad7faa15c114",
+  "versionName": "2.0.15",
+  "versionCode": 272,
+  "sha256": "4556dd83fc45fd448d59dcffeaa17304efa47d620701bca57389a1099ec9edc4",
   "changelog": [
     "Strengthened WhatsApp validation and blocked copy, cut and paste in WhatsApp fields across booking and update screens.",
     "Removed the two-year limit from follow-up name searches and added a message when spreadsheet search begins.",
