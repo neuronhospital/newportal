@@ -1,9 +1,10 @@
 {
-  "versionName": "2.0.16",
-  "versionCode": 273,
-  "sha256": "b1e60cf927b309d0b5d8cd8f6a9d6c0c7e43957b2ac7f0a0b5f33ff265aee397",
+  "versionName": "2.0.17",
+  "versionCode": 274,
+  "sha256": "82606108b2824683775723a6d6e59794181f8f472a7b1973900ae63af17c3539",
   "changelog": [
     "Add Option to delete EEG Booking",
+    "Improve OPD Cancellation and Deletion Process based on current Patient Entries",
     "Updated Code.gs backend"
   ]
 }
