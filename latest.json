@@ -1,14 +1,9 @@
 {
-  "versionName": "2.0.15",
-  "versionCode": 272,
-  "sha256": "4556dd83fc45fd448d59dcffeaa17304efa47d620701bca57389a1099ec9edc4",
+  "versionName": "2.0.16",
+  "versionCode": 273,
+  "sha256": "b1e60cf927b309d0b5d8cd8f6a9d6c0c7e43957b2ac7f0a0b5f33ff265aee397",
   "changelog": [
-    "Strengthened WhatsApp validation and blocked copy, cut and paste in WhatsApp fields across booking and update screens.",
-    "Removed the two-year limit from follow-up name searches and added a message when spreadsheet search begins.",
-    "Sorted All Cities daily patient details by scheduled morning and evening city sessions in local and spreadsheet results.",
-    "Added a Later option to dismiss an available app update prompt.",
-    "Added GitHub-based release notes to App Version, with offline caching.",
-    "Updated Share App to create a direct APK download link using the latest versionName.",
-    "Clarified Visiting Date display and placement in visit-information screens."
+    "Add Option to delete EEG Booking",
+    "Updated Code.gs backend"
   ]
 }
