@@ -1,10 +1,9 @@
 {
-  "versionName": "2.0.21",
-  "versionCode": 278,
-  "sha256": "fd1c757dc4f77f3457957d197bedc7e3ec4af90e7c7a8f9d85a513d46cd017a4",
+  "versionName": "2.0.24",
+  "versionCode": 281,
+  "sha256": "8c10961f8354b381272f4456e663c7366f3c5d6f4534c04193159f58e9680acc",
   "changelog": [
-    "Add Option to delete EEG Booking",
-    "Improve OPD Cancellation and Deletion Process based on current Patient Entries",
-    "Updated Code.gs backend"
+    "Added WhatsApp and Call buttons in Patient Details for quick patient communication.",
+    "App update related changes."
   ]
 }
