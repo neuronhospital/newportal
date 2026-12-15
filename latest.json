@@ -1,7 +1,7 @@
 {
-  "versionName": "2.0.24",
-  "versionCode": 281,
-  "sha256": "8c10961f8354b381272f4456e663c7366f3c5d6f4534c04193159f58e9680acc",
+  "versionName": "2.0.25",
+  "versionCode": 282,
+  "sha256": "3e9824005191797985b0132d49203d5766ed5e61b07635c585a065564a676012",
   "changelog": [
     "Added WhatsApp and Call buttons in Patient Details for quick patient communication.",
     "App update related changes."
