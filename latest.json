@@ -1,9 +1,10 @@
 {
-  "versionName": "2.0.25",
-  "versionCode": 282,
-  "sha256": "3e9824005191797985b0132d49203d5766ed5e61b07635c585a065564a676012",
+  "versionName": "2.0.26",
+  "versionCode": 283,
+  "sha256": "e38e4082f1f9745560b8ee1b1f296e37d323bcbd3ad179dfb2b1a612ad1f7e53",
   "changelog": [
-    "Added WhatsApp and Call buttons in Patient Details for quick patient communication.",
+    "Improve : WhatsApp and Call buttons in Patient Details for quick patient communication.",
+    "Export AEC Contact to device",
     "App update related changes."
   ]
 }
