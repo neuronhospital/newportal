@@ -1,7 +1,7 @@
 {
-  "versionName": "2.0.53",
-  "versionCode": 310,
-  "sha256": "0f11e48331029a6d92768e88cb8031892b686dfbf5f4974810b0d918bc6b9c7e",
+  "versionName": "2.0.57",
+  "versionCode": 314,
+  "sha256": "d446b4db2c41a9702ec67cf2c5297e962659cf293aa4fd8a7285c40185f8b6b0",
   "changelog": [
     "Discontinued Barshi across active city workflows; historical records are retained.",
     "Added cross-city WhatsApp patient lookup during OPD booking.",
