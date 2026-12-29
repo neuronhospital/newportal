@@ -1,13 +1,14 @@
 {
-  "versionName": "2.1.10",
-  "versionCode": 325,
-  "sha256": "f0b259c41bb1efe0f207313379337c1601c24cde76f5b4ee2e519f235ce5f3b0",
+  "versionName": "2.1.12",
+  "versionCode": 327,
+  "sha256": "84b884d452c641c9eff77c7ebcf78dc22d45695aa32f44b8612235e23ffcbd04",
   "changelog": [
-    "Discontinued Barshi across active city workflows; historical records are retained.",
-    "Added cross-city WhatsApp patient lookup during OPD booking.",
-    "Added global seven-city Follow-up cache download, verification, status monitoring and manual refresh.",
-    "Expanded OPD Today search to cover patient details, booking status and amounts paid.",
-    "Updated Latur default EEG booking charge to ₹1,500.",
-    "Blocked patient-entry deletion when an OPD or EEG refund is recorded."
+    "Removed Barshi from active city workflows; historical records remain unchanged.",
+    "Implemented seven-city Follow-up cache synchronization with validation, progress tracking and manual refresh.",
+    "OPD booking now uses local cross-city WhatsApp lookup; unmatched numbers are classified as New without a backend lookup.",
+    "Expanded OPD Today search and improved sync, cancellation, deletion and mutation recovery.",
+    "Updated city-based notification routing and preferences, including PreBooking and EEG Calls.",
+    "Improved PreBooking, statistics, EEG Calls and app-update handling.",
+    "Preserved patient data and scheduled background work during app upgrades."
   ]
 }
