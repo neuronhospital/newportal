@@ -1,7 +1,7 @@
 {
-  "versionName": "2.1.12",
-  "versionCode": 327,
-  "sha256": "84b884d452c641c9eff77c7ebcf78dc22d45695aa32f44b8612235e23ffcbd04",
+  "versionName": "2.1.14",
+  "versionCode": 329,
+  "sha256": "e2ce21acdba31d85c37bb33dc42632b8c6e08afa62af01cb7939044f4cb291ea",
   "changelog": [
     "Removed Barshi from active city workflows; historical records remain unchanged.",
     "Implemented seven-city Follow-up cache synchronization with validation, progress tracking and manual refresh.",
